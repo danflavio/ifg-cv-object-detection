@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# YOLO / Ultralytics
+runs/
+weights/
+*.pt
+*.pth
+*.onnx
+
+# Ambiente, editores e SO
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
